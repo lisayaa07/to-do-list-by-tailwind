@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>edit</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/material_yellow.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <!-- <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #d7bfa5;
+        --color-secondary: #4b3f33;
+      }
+    </style> -->
+</head>
+<body class="bg-[#f5e9d2] text-[#4b3f33] min-h-[100vh] m-0 p-[30px] font-['Mitr']">
+  <h1 class="
+  bg-[#d7bfa5]
+  text-[#3c2e25]
+  px-[25px] py-[10px]
+  rounded-[10px]
+  shadow-[2px_2px_6px_rgba(0,0,0,0.2)]
+  tracking-[2px]
+  text-center
+  text-[2rem]
+  font-bold
+">แก้ไขงาน</h1>
+
+  <div class="bg-[#fff7e0] border-[2px] border-solid border-[#bca88e] rounded-xl p-5 mt-[30px] shadow-[5px_5px_0px_#c2a87c] w-[90%] mx-auto max-w-[700px] ">
+    <div class="flex-1 justify-between gap-[10px] flex-wrap">
+      <input type="text" class="flex p-[10px] border-[1px] border-solid solid-[#b6a382] rounded-[8px] bg-[#fffaf0] text-[#4b3f33]" id="editTaskInput">
+      <input type="date" id="editDateInput">
+      <button class="bg-[#c3a784] text-[#fff] py-[10px] px-[15px] rounded-[10px] font-bold shadow-[3px_3px_0px_#9c815e] border-2 border-[#b08f6a] font-['Courier_New',monospace] " id="saveBtn">บันทึก</button>
+    </div>
+  </div>
+
+ <footer class="mt-[40px] text-center text-[0.9em] text-[#6b5b4b]">
+  <a href="index.html" class="bg-[#c3a784] text-[#fff] py-[10px] px-[15px] rounded-[10px] font-bold shadow-[3px_3px_0px_#9c815e] border-2 border-[#b08f6a] font-['Courier_New',monospace] "ห>กลับไปหน้าหลัก</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

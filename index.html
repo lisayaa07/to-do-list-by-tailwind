@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/material_yellow.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <title>To-Do-List-by-Tailwind</title>
+</head>
+
+
+<body class="bg-[#f5e9d2] text-[#4b3f33] min-h-[100vh] m-0 p-[30px] font-['Mitr']">
+
+  <h1 class="
+  bg-[#d7bfa5]
+  text-[#3c2e25]
+  px-[25px] py-[10px]
+  rounded-[10px]
+  shadow-[2px_2px_6px_rgba(0,0,0,0.2)]
+  tracking-[2px]
+  text-center
+  text-[2rem]
+  font-bold
+
+  
+">
+  **My To-Do List**
+</h1>
+
+  <!--  Dashboard Boxes -->
+  <div class="flex gap-[15px] mt-[20px]">
+  <div class="flex-1 text-center shadow-[4px_4px_0px_#c2a87c] cursor-pointer transition-[0.3s] p-[15px] rounded-xl border-2 border-solid border-[#bca88e] bg-[#e8dfcf]" id="filterPending">
+    <h2 class="text-[2rem] m-0 text-[#4b3f33] font-bold ">Pending</h2>
+    <p class="text-[2rem] m-0 text-[#4b3f33] font-bold " id="pendingCount">0</p>
+  </div>
+  <div class="flex-1 text-center shadow-[4px_4px_0px_#c2a87c] cursor-pointer transition-[0.3s] p-[15px] rounded-xl border-2 border-solid border-[#bca88e] bg-[#e8dfcf]" id="filterDone">
+    <h2 class="text-[2rem] m-0 text-[#4b3f33] font-bold ">Completed</h2>
+    <p class="text-[2rem] m-0 text-[#4b3f33] font-bold " id="doneCount">0</p>
+  </div>
+  <div class="flex-1 text-center shadow-[4px_4px_0px_#c2a87c] cursor-pointer transition-[0.3s] p-[15px] rounded-xl border-2 border-solid border-[#bca88e] bg-[#e8dfcf]" id="filterAll">
+    <h2 class="text-[2rem] m-0 text-[#4b3f33] font-bold ">Total</h2>
+    <p class="text-[2rem] m-0 text-[#4b3f33] font-bold " id="totalCount">0</p>
+  </div>
+  <div class="flex-1 text-center shadow-[4px_4px_0px_#c2a87c] cursor-pointer transition-[0.3s] p-[15px] rounded-xl border-2 border-solid border-[#bca88e] bg-[#e8dfcf]" id="openDiary">
+    <h2 class="text-[2rem] m-0 text-[#4b3f33] font-bold " >My Diary</h2>
+    <p class="text-[2rem] m-0 text-[#4b3f33] font-bold " >Write a note</p>
+  </div>
+</div>
+
+
+  <!-- To-do Input -->
+  <div class="bg-[#fff7e0] border-2 border-solid border-[#bca88e] rounded-xl p-[20px] mt-[30px] shadow-[5px_5px_0px_#c2a87c] w-[90%] mx-auto max-w-[700px] ">
+    <div class="flex gap-[10px] justify-between flex-wrap ">
+      <input type="text" class="flex-1 p-[10px] border border-[#b6a382] rounded-[8px] bg-[#fffaf0] text-[#4b3f33]" id="taskInput" placeholder="พิมพ์สิ่งที่ต้องทำ...">
+      <input type="date" id="dateInput" class="">
+      <button id="addBtn" class="bg-[#c3a784] border-none text-[#fff] py-[10px] px-[15px] rounded-[8px] cursor-pointer font-bold font-['Courier_New',monospace] ">เพิ่ม</button>
+    </div>
+    <ul class="p-[0] mt-[15px] list-none" id="taskList"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
