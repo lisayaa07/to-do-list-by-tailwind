@@ -103,12 +103,6 @@ if (document.getElementById('taskInput')) {
       editBtn.className = `
             bg-[#d4a373]
             hover:bg-[#b67d4e]
-            text-[#fff]
-            py-[5px] px-[10px]
-            rounded-[8px]
-            cursor-pointer
-            font-bold
-            transition duration-200
             font-['Courier_New',monospace]
             `;
       editBtn.onclick = () => {
@@ -122,12 +116,6 @@ if (document.getElementById('taskInput')) {
       deleteBtn.className = `
             bg-[#b46363]
             hover:bg-[#9e4444]
-            text-[#fff]
-            py-[5px] px-[10px]
-            rounded-[8px]
-            cursor-pointer
-            font-bold
-            transition duration-200
             font-['Courier_New',monospace]
 
             `;
@@ -358,12 +346,6 @@ if (document.getElementById('diaryDate')) {
       editBtn.className = `
             bg-[#d4a373]
             hover:bg-[#b67d4e]
-            text-[#fff]
-            py-[5px] px-[10px]
-            rounded-[8px]
-            cursor-pointer
-            font-bold
-            transition duration-200
             font-['Courier_New',monospace]
             `;
 
@@ -386,12 +368,6 @@ if (document.getElementById('diaryDate')) {
       deleteBtn.className = `
             bg-[#b46363]
             hover:bg-[#9e4444]
-            text-[#fff]
-            py-[5px] px-[10px]
-            rounded-[8px]
-            cursor-pointer
-            font-bold
-            transition duration-200
             font-['Courier_New',monospace]
 
             `;

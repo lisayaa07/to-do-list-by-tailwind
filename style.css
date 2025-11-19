@@ -1,0 +1,503 @@
+@import url('https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500;600;700&display=swap');
+
+html, body {
+  font-family: 'Mitr', 'Courier New', sans-serif;
+  background-color: #f5e9d2;
+  color: #4b3f33;
+  min-height: 100vh;
+  margin: 0;
+  padding: 30px;
+}
+
+/* ✅ ลบ display:flex ออกจาก body เพื่อให้ขนาด container กลับมาเท่าเดิม */
+
+/* ส่วนหัวของแต่ละหน้า */
+
+
+/* ===== Dashboard ===== */
+
+
+.dash-box:hover {
+  transform: scale(1.05);
+}
+
+.pending-box {
+  background: #e8dfcf;
+}
+
+.done-box {
+  background: #e8dfcf;
+}
+
+.total-box {
+  background: #e8dfcf;
+  
+}
+
+.diary-box {
+  background: #e8dfcf;
+  
+}
+.diary-box:hover {
+  background: #e2c8a7;
+  transform: scale(1.05);
+}
+.pending-box:hover {
+  background: #e2c8a7;
+  transform: scale(1.05);
+}
+.done-box:hover {
+  background: #e2c8a7;
+  transform: scale(1.05);
+}
+.total-box:hover {
+  background: #e2c8a7;
+  transform: scale(1.05);
+}
+
+.dash-box h1 {
+  margin: 0;
+  color: #3c2e25;
+}
+
+.dash-box p {
+  font-size: 2rem;
+  margin: 0;
+  color: #4b3f33;
+  font-weight: bold;
+}
+
+/* ===== To-Do Area ===== */
+
+
+
+
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #b6a382;
+  border-radius: 8px;
+  background-color: #fffaf0;
+  color: #4b3f33;
+}
+
+
+
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  background: #f9e4c9;
+  border: 1px solid #bfa77c;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.3);
+  accent-color: #b78a5a;
+  cursor: pointer;
+}
+
+.task-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-date {
+  font-size: 0.8em;
+  color: #7a6b5a;
+}
+
+.btn-group {
+  display: flex;
+  gap: 5px;
+}
+
+.edit-btn {
+  background: #d4a373;
+}
+
+.delete-btn {
+  background: #b46363;
+}
+
+.edit-btn:hover {
+  background: #b67d4e;
+}
+
+.delete-btn:hover {
+  background: #9e4444;
+}
+
+.retro-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #c3a784;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 3px 3px 0px #9c815e;
+  border: 2px solid #b08f6a;
+  transition: all 0.2s ease;
+  font-family: 'Courier New', monospace;
+}
+
+.retro-btn:hover {
+  background-color: #a28563;
+  box-shadow: 1px 1px 0px #8a6c4f;
+  transform: translateY(2px);
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #6b5b4b;
+}
+
+/* ==== Diary Page ==== */
+.diary-container {
+  background: #fff7e0;
+  border: 2px solid #bca88e;
+  border-radius: 15px;
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 5px 5px 0px #c2a87c;
+  margin: 30px auto; /* ✅ ทำให้กล่องอยู่ตรงกลางแนวนอน */
+}
+
+.diary-input input[type="date"] {
+  padding: 8px 10px;
+  border: 1px solid #b6a382;
+  border-radius: 8px;
+  background-color: #fffaf0;
+  color: #4b3f33;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+}
+
+.diary-input button {
+  background-color: #c3a784;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 3px 3px 0px #9c815e;
+  transition: 0.2s;
+}
+.diary-input button:hover {
+  background-color: #a28563;
+  transform: translateY(1px);
+}
+
+.text-area-box {
+  display: flex;
+  justify-content: center;  /* จัดให้อยู่กลางแนวนอน */
+  align-items: center;      /* จัดให้อยู่กลางแนวตั้ง */
+  height: 60vh;             /* ความสูงเท่ากับ 60% ของหน้าจอ */
+}
+
+.text-area-box textarea {
+  width: 80%;               /* ให้ textarea กว้าง 80% ของกรอบ */
+  height: 70%;              /* ให้สูงพอดี */
+  border-radius: 10px;
+  border: 1px solid #b6a382;
+  background-color: #fffaf0;
+  color: #4b3f33;
+  padding: 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.15);
+  resize: none;
+}
+
+
+/* ==== Diary List ==== */
+.diary-list {
+  background: #fff7e0;
+  border: 2px solid #bca88e;
+  border-radius: 15px;
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 5px 5px 0px #c2a87c;
+  margin: 30px auto; /* ✅ ให้อยู่ตรงกลางเช่นกัน */
+}
+
+.diary-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.diary-list li {
+  background: #f9e4c9;
+  border: 1px solid #bfa77c;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  text-align: center;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.diary-list li:hover {
+  background-color: #e9d1a8;
+  transform: scale(1.02);
+}
+
+/* ==== Popup ==== */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-box {
+  background: #fff7e0;
+  border: 2px solid #bca88e;
+  border-radius: 15px;
+  padding: 20px;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 5px 5px 0px #c2a87c;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.popup-box h3 {
+  margin-top: 0;
+  color: #3c2e25;
+}
+
+.popup-box button {
+  background-color: #c3a784;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.popup-box button:hover {
+  background-color: #a28563;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn, .delete-btn {
+  background-color: #c3a784;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+  font-family: 'Courier New', monospace;
+}
+
+.edit-btn:hover {
+  background-color: #b67d4e;
+}
+
+.delete-btn {
+  background-color: #b46363;
+}
+
+.delete-btn:hover {
+  background-color: #9e4444;
+}
+
+
+.image-upload {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.image-upload input[type="file"] {
+  background-color: #fffaf0;
+  border: 1px solid #b6a382;
+  padding: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Courier New', monospace;
+}
+
+.image-upload input[type="file"]:hover {
+  background-color: #f5e9d2;
+}
+
+.popup-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 10px auto 0;
+  display: block;
+}
+
+.popup-box img {
+  width: 250px;          /* ✅ กำหนดความกว้างคงที่ */
+  height: 250px;         /* ✅ กำหนดความสูงคงที่ */
+  object-fit: cover;     /* ✅ ครอบรูปให้พอดีกรอบ โดยไม่บิดเบี้ยว */
+  border-radius: 10px;
+  margin-top: 10px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;    /* ✅ จัดให้อยู่ตรงกลาง */
+}
+
+
+
+/* 🎨 ปรับสไตล์ input type="date" ให้เข้ากับธีม Retro */
+input[type="date"] {
+  appearance: none;              /* ซ่อนสไตล์เดิมของเบราว์เซอร์ */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: #fffaf0;
+  border: 2px solid #bca88e;
+  border-radius: 10px;
+  color: #4b3f33;
+  padding: 10px 15px;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  box-shadow: 3px 3px 0px #c2a87c;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+input[type="date"]:hover {
+  background-color: #f5e9d2;
+  transform: scale(1.03);
+}
+
+input[type="date"]:focus {
+  outline: none;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* 🔽 ไอคอนลูกศร dropdown (สำหรับ Chrome / Edge / Safari) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="%234b3f33" height="18" viewBox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right;
+  padding-right: 10px;
+  filter: sepia(40%);
+}
+
+/* ==== ปรับสไตล์ Flatpickr ให้เข้ากับธีม Retro ==== */
+.flatpickr-calendar {
+  background: #fff7e0;
+  border: 2px solid #bca88e;
+  box-shadow: 5px 5px 0px #c2a87c;
+  border-radius: 12px;
+  font-family: 'Courier New', monospace;
+  color: #4b3f33;
+}
+
+.flatpickr-months {
+  background-color: #d7bfa5;
+  color: #3c2e25;
+  border-bottom: 2px solid #bca88e;
+}
+
+.flatpickr-monthDropdown-months,
+.flatpickr-current-month span.cur-month,
+.flatpickr-current-month input.cur-year {
+  color: #3c2e25 !important;
+  font-weight: bold;
+}
+
+.flatpickr-weekdays {
+  background-color: #f5e9d2;
+}
+
+.flatpickr-weekday {
+  color: #3c2e25;
+  font-weight: bold;
+}
+
+.flatpickr-day {
+  border-radius: 6px;
+  color: #4b3f33;
+  transition: 0.2s;
+}
+
+.flatpickr-day:hover {
+  background-color: #e9d1a8;
+}
+
+.flatpickr-day.today {
+  background-color: #d7bfa5;
+  color: #fff;
+  border: none;
+}
+
+.flatpickr-day.selected {
+  background-color: #c3a784 !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+.flatpickr-day.inRange,
+.flatpickr-day.nextMonthDay {
+  color: #9a8d7a;
+}
+/* สไตล์ช่องเลือกวันที่ (Flatpickr altInput) ให้ดูโค้งมนและเข้าธีม Retro */
+input.flatpickr-input[readonly],
+.flatpickr-input[placeholder],
+input.flatpickr-input {
+  background-color: #fffaf0 !important;
+  border: 2px solid #bca88e !important;
+  border-radius: 12px !important;
+  color: #4b3f33 !important;
+  font-family: 'Courier New', monospace !important;
+  font-size: 1rem !important;
+  padding: 10px 15px !important;
+  box-shadow: 3px 3px 0px #c2a87c !important;
+  transition: 0.2s;
+  width: 100%;
+}
+
+input.flatpickr-input::placeholder {
+  color: #8b7a66;
+  opacity: 0.8;
+}
+
+input.flatpickr-input:hover {
+  background-color: #f5e9d2 !important;
+  transform: scale(1.03);
+}
+
+input.flatpickr-input:focus {
+  outline: none;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25);
+}
